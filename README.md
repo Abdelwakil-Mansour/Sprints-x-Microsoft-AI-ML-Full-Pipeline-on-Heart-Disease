@@ -27,7 +27,7 @@ This project aims to predict the likelihood of heart disease using machine learn
 - Pyngrok (for deployment)
 - Joblib (model persistence)
 
-## ▶ How to Run the App
+##  How to Run the App
 1. Clone this repository:
 git clone <your-repo-link>
 cd heart-disease-prediction
@@ -41,10 +41,10 @@ streamlit run app.py
 4. (Optional) Deploy via Ngrok:
 python ngrok_tunnel.py
 
-## 📊 Evaluation Metrics
+##  Evaluation Metrics
 See [evaluation_metrics.txt](evaluation_metrics.txt) for full details.
 
-## 🌐 Deployment
+##  Deployment
 Ngrok provides a temporary public URL for accessing the app.
 
 ---
